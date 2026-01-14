@@ -191,10 +191,10 @@ function App() {
     </p>
     <div className="space-y-1">
       <p className="text-amber-100/80 font-mono text-xs select-all hover:text-white transition-colors">
-        (620) 423-5781
+        (000) 000-0000
       </p>
       <p className="text-amber-100/80 font-mono text-xs select-all hover:text-white transition-colors">
-        bennett2005ethan@gmail.com
+        youremail@email.com
       </p>
     </div>
   </div>
