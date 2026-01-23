@@ -35,9 +35,6 @@ function App() {
           </div>
 
           <div className="z-10 w-full max-w-2xl p-8 md:p-16 bg-black/40 backdrop-blur-md border border-white/10 rounded-sm text-center">
-            <span className="text-amber-500 font-bold tracking-[0.3em] text-[10px] md:text-xs uppercase">
-              Est. 1994 // High Sierra
-            </span>
             <h1 className="text-amber-100 text-5xl md:text-8xl font-black uppercase mt-4 mb-6 leading-none">
               The <br className="hidden md:block" />
               Outfitter
@@ -173,7 +170,7 @@ function App() {
                   Lead Expeditions
                 </h4>
                 <p className="text-white text-2xl md:text-3xl font-black tracking-tighter mb-2 uppercase">
-                  Ethan Bennett
+                  Guide Name
                 </p>
                 <div className="space-y-1">
                   <p className="text-amber-100/80 font-mono text-xs">(000) 000-0000</p>
